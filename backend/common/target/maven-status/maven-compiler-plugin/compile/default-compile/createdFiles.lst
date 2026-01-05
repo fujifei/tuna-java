@@ -1,0 +1,6 @@
+com/tuna/database/DatabaseConfig.class
+com/tuna/repository/UserRepository.class
+com/tuna/config/Config.class
+com/tuna/models/CreateUserRequest.class
+com/tuna/models/UpdateStatusRequest.class
+com/tuna/models/UserInfo.class

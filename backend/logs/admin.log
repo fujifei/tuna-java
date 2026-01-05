@@ -1,0 +1,97 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::               (v2.7.14)
+
+2026-01-03 08:37:02.126  INFO 28899 --- [           main] com.tuna.admin.AdminApplication          : Starting AdminApplication using Java 18.0.1.1 on C02G20Q2MD6M with PID 28899 (/Users/jifei.fu/project/qa/tuna-java/backend/admin/target/admin-1.0.0.jar started by jifei.fu in /Users/jifei.fu/project/qa/tuna-java/backend)
+2026-01-03 08:37:02.128  INFO 28899 --- [           main] com.tuna.admin.AdminApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-01-03 08:37:03.019  INFO 28899 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8913 (http)
+2026-01-03 08:37:03.029  INFO 28899 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-03 08:37:03.029  INFO 28899 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.78]
+2026-01-03 08:37:03.105  INFO 28899 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-01-03 08:37:03.105  INFO 28899 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 936 ms
+2026-01-03 08:37:03.179  INFO 28899 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-03 08:37:03.349  INFO 28899 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-03 08:37:03.708  INFO 28899 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8913 (http) with context path ''
+2026-01-03 08:37:03.716  INFO 28899 --- [           main] com.tuna.admin.AdminApplication          : Started AdminApplication in 1.984 seconds (JVM running for 2.528)
+2026-01-03 08:37:08.313  INFO 28899 --- [nio-8913-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-03 08:37:08.313  INFO 28899 --- [nio-8913-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-03 08:37:08.315  INFO 28899 --- [nio-8913-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-01-03 08:40:37.028  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m33s558ms).
+2026-01-03 08:53:51.524  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m44s367ms).
+2026-01-03 08:58:02.404  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m10s358ms).
+2026-01-03 09:25:24.347  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=26m51s900ms).
+2026-01-03 09:34:07.489  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=8m43s142ms).
+2026-01-03 09:53:27.734  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m20s230ms).
+2026-01-03 10:07:24.939  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m27s197ms).
+2026-01-03 10:26:02.754  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m7s804ms).
+2026-01-03 10:44:37.254  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m4s488ms).
+2026-01-03 11:00:53.489  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m46s227ms).
+2026-01-03 11:18:41.502  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m48s13ms).
+2026-01-03 11:31:19.816  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m8s276ms).
+2026-01-03 11:46:50.483  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Retrograde clock change detected (housekeeper delta=29s656ms), soft-evicting connections from pool.
+2026-01-03 12:31:18.933  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=30m27s374ms).
+2026-01-03 12:47:56.337  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m7s345ms).
+2026-01-03 12:54:35.282  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6m8s944ms).
+2026-01-03 13:10:35.662  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s373ms).
+2026-01-03 13:48:10.658  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=29m4s879ms).
+2026-01-03 17:47:12.593  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h59m1s936ms).
+2026-01-03 21:47:36.445  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4h23s852ms).
+2026-01-03 23:48:02.069  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2h25s624ms).
+2026-01-04 02:00:12.812  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2h12m10s375ms).
+2026-01-04 09:55:18.479  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7h55m6s35ms).
+2026-01-04 12:02:21.273  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Retrograde clock change detected (housekeeper delta=29s835ms), soft-evicting connections from pool.
+2026-01-04 12:17:49.344  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Retrograde clock change detected (housekeeper delta=27s961ms), soft-evicting connections from pool.
+2026-01-04 12:53:39.117  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=30m19s592ms).
+2026-01-04 13:29:05.117  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=30m23s357ms).
+2026-01-04 14:01:06.859  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m1s431ms).
+2026-01-04 15:47:05.758  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Retrograde clock change detected (housekeeper delta=28s51ms), soft-evicting connections from pool.
+2026-01-04 17:47:40.089  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Retrograde clock change detected (housekeeper delta=29s865ms), soft-evicting connections from pool.
+2026-01-04 19:51:03.842  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=30m22s852ms).
+2026-01-04 19:58:13.708  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m39s641ms).
+2026-01-04 20:14:23.207  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m9s505ms).
+2026-01-04 20:34:32.595  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m38s949ms).
+2026-01-04 20:56:59.990  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m27s267ms).
+2026-01-04 21:02:54.186  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m24s151ms).
+2026-01-04 21:10:19.914  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m25s653ms).
+2026-01-04 21:16:16.655  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m26s704ms).
+2026-01-04 21:21:43.566  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m26s911ms).
+2026-01-04 21:27:40.472  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m26s896ms).
+2026-01-04 21:34:09.295  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m28s785ms).
+2026-01-04 21:41:05.206  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m25s507ms).
+2026-01-04 21:47:02.018  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m26s806ms).
+2026-01-04 21:52:57.578  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m25s561ms).
+2026-01-04 21:58:24.418  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m26s840ms).
+2026-01-04 22:04:18.623  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m24s203ms).
+2026-01-04 22:10:15.463  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m26s838ms).
+2026-01-04 22:27:46.381  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m909ms).
+2026-01-04 22:43:27.183  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m40s802ms).
+2026-01-04 23:06:57.296  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m18s424ms).
+2026-01-05 00:08:12.578  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h45s265ms).
+2026-01-05 00:23:44.312  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m31s737ms).
+2026-01-05 00:24:12.610  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Retrograde clock change detected (housekeeper delta=28s298ms), soft-evicting connections from pool.
+2026-01-05 02:24:39.480  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2h26s870ms).
+2026-01-05 03:00:47.332  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=30m7s771ms).
+2026-01-05 03:17:53.238  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m33s987ms).
+2026-01-05 05:10:02.982  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h39m9s571ms).
+2026-01-05 06:12:52.614  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h1m49s611ms).
+2026-01-05 06:31:34.761  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m12s126ms).
+2026-01-05 08:32:30.786  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h44m55s793ms).
+2026-01-05 08:33:00.638  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Retrograde clock change detected (housekeeper delta=29s853ms), soft-evicting connections from pool.
+2026-01-05 09:48:46.132  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h15m45s452ms).
+2026-01-05 10:44:18.731  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m31s39ms).
+2026-01-05 12:44:42.831  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=30m22s658ms).
+2026-01-05 13:04:19.765  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m6s246ms).
+2026-01-05 13:21:55.608  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m35s692ms).
+2026-01-05 13:40:26.298  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m30s594ms).
+2026-01-05 13:50:09.746  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6m43s398ms).
+2026-01-05 13:56:04.570  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m24s781ms).
+2026-01-05 14:02:01.374  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m26s805ms).
+2026-01-05 14:30:23.012  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m21s526ms).
+2026-01-05 14:36:19.792  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m26s756ms).
+2026-01-05 14:39:31.068  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m41s230ms).
+2026-01-05 17:03:36.659  WARN 28899 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m3s759ms).
